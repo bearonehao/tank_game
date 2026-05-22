@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>坦克对战</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'Courier New', monospace;
+    overflow: hidden;
+  }
+  #header {
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    padding: 8px 0;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  .score-blue { color: #4af; }
+  .score-red { color: #f55; }
+  #gameCanvas {
+    border: 3px solid #444;
+    display: block;
+    image-rendering: pixelated;
+  }
+  #footer {
+    width: 800px;
+    padding: 6px 0;
+    color: #777;
+    font-size: 13px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="header">
+  <span class="score-blue">玩家1 (蓝): <span id="score1">0</span></span>
+  <span id="gameMode">先得 5 分获胜</span>
+  <span class="score-red">玩家2 (红): <span id="score2">0</span></span>
+</div>
+<canvas id="gameCanvas" width="800" height="600"></canvas>
+<div id="footer">玩家1: WASD 移动 / 空格射击 / Q 放地雷 &nbsp;|&nbsp; 玩家2: 方向键移动 / Enter 射击 / RShift 放地雷 &nbsp;|&nbsp; P 暂停</div>
+
+<script src="js/constants.js"></script>
+<script src="js/input.js"></script>
+<script src="js/collision.js"></script>
+<script src="js/tank.js"></script>
+<script src="js/bullet.js"></script>
+<script src="js/particle.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/powerup.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/map.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/gamemanager.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
